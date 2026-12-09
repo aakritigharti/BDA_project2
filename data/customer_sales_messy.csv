@@ -1,0 +1,11 @@
+CustomerID,Customer Name,Email,City,Product,Sales,Quantity,Order Date
+101,Ram Sharma,ram@gmail.com,Kathmandu,Laptop,50000.0,1.0,2024-01-10
+102,hari lama,hari@gmail.com,ktm,Mobile,25000.0,2.0,15/01/2024
+103,Sita Rai,,Pokhara,Tablet,18000.0,1.0,2024/01/18
+104,Anita KC,anita@gmail.com,Kathmandu,Laptop,,1.0,2024-01-20
+105,Ram Sharma,ram@gmail.com,Kathmandu,Laptop,50000.0,1.0,2024-01-10
+106,Gita Rai,gita@gmail.com,pokhara,Mobile,25000.0,,2024-01-25
+107,Hari Lama,hari@gmail.com,KTM,Mobile,25000.0,2.0,15/01/2024
+108,,test@gmail.com,Biratnagar,Tablet,15000.0,1.0,wrong_date
+109,Ramesh Shrestha,,kathmandu,Laptop,55000.0,1.0,2024-02-01
+110,Sunita Karki,sunita@gmail.com,,Mobile,22000.0,2.0,2024-02-05

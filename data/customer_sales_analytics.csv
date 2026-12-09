@@ -1,0 +1,31 @@
+CustomerID,CustomerName,Email,City,Product,Sales,Quantity,OrderDate,Segment
+101,Ram Sharma,ram@gmail.com,Kathmandu,Laptop,50000,1,2024-01-10,VIP
+102,hari lama,hari@gmail.com,ktm,Mobile,25000,2,15/01/2024,New
+103,Sita Rai,,Pokhara,Tablet,18000,1,2024/01/18,Returning
+104,Anita KC,anita@gmail.com,Kathmandu,Laptop,,1,2024-01-20,VIP
+105,Ram Sharma,ram@gmail.com,Kathmandu,Laptop,50000,1,2024-01-10,VIP
+106,Gita Rai,gita@gmail.com,pokhara,Mobile,25000,,2024-01-25,New
+107,Hari Lama,hari@gmail.com,KTM,Mobile,25000,2,15/01/2024,New
+108,,test@gmail.com,Biratnagar,Tablet,15000,1,wrong_date,Returning
+109,Ramesh Shrestha,,kathmandu,Laptop,55000,1,2024-02-01,VIP
+110,Sunita Karki,sunita@gmail.com,,Mobile,22000,2,2024-02-05,New
+111,Bibek Sharma,bibek@gmail.com,Pokhara,Laptop,48000,1,2024-02-10,VIP
+112,Nabin Rai,nabin@gmail.com,Butwal,Tablet,16000,2,2024-02-12,Returning
+113,Sarita KC,sarita@gmail.com,Dharan,Mobile,21000,1,2024-02-15,New
+114,Roshan Lama,,KTM,Laptop,53000,1,2024-02-18,VIP
+115,Sabin Shrestha,sabin@gmail.com,Pokhara,Mobile,27000,2,2024-02-20,Returning
+116,Anjali Rai,anjali@gmail.com,Butwal,Tablet,,1,2024-02-22,New
+117,Kiran Karki,kiran@gmail.com,Dharan,Laptop,62000,1,2024-02-25,VIP
+118,Milan Sharma,milan@gmail.com,Kathmandu,Mobile,24000,2,2024-03-01,New
+119,Sujata KC,,Pokhara,Tablet,19000,1,2024-03-05,Returning
+120,Prakash Rai,prakash@gmail.com,KTM,Laptop,57000,1,2024-03-08,VIP
+121,Ram Sharma,ram@gmail.com,Kathmandu,Laptop,50000,1,2024-03-10,VIP
+122,Sita Rai,,Pokhara,Tablet,18000,1,2024-03-12,Returning
+123,Gita Rai,gita@gmail.com,pokhara,Mobile,25000,2,2024-03-15,New
+124,Hari Lama,hari@gmail.com,KTM,Mobile,25000,2,2024-03-18,New
+125,,missing@gmail.com,Biratnagar,Tablet,14000,1,bad_date,Returning
+126,Ramesh Shrestha,,kathmandu,Laptop,55000,1,2024-03-22,VIP
+127,Sunita Karki,sunita@gmail.com,,Mobile,22000,2,2024-03-25,New
+128,Nabin Rai,nabin@gmail.com,Butwal,Tablet,16000,2,2024-03-28,Returning
+129,Kiran Karki,kiran@gmail.com,Dharan,Laptop,62000,1,2024-03-30,VIP
+130,Milan Sharma,milan@gmail.com,Kathmandu,Mobile,24000,2,2024-04-01,New
